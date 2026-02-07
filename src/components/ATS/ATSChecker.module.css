@@ -1,0 +1,103 @@
+.container {
+    background-color: var(--color-surface);
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    margin-top: var(--space-lg);
+}
+
+.title {
+    margin-bottom: var(--space-sm);
+    color: var(--color-text);
+    font-family: var(--font-serif);
+}
+
+.desc {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-md);
+    font-size: 0.9rem;
+}
+
+.textarea {
+    width: 100%;
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-md);
+    resize: vertical;
+    font-family: inherit;
+}
+
+.button {
+    background-color: var(--color-primary);
+    color: white;
+    padding: var(--space-sm) var(--space-xl);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    width: 100%;
+    margin-bottom: var(--space-lg);
+    transition: background-color var(--transition-fast);
+}
+
+.button:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-lg);
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-lg);
+}
+
+.scoreCircle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 8px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.scoreValue {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.scoreLabel {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+}
+
+.missing {
+    width: 100%;
+}
+
+.missing h4 {
+    margin-bottom: var(--space-sm);
+    color: var(--color-text);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.tag {
+    background-color: #fee2e2;
+    color: #ef4444;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-full);
+    font-size: 0.875rem;
+}
+
+.perfect {
+    color: #22c55e;
+    font-weight: 600;
+}

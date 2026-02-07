@@ -1,0 +1,154 @@
+.page {
+    background-color: white;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 20mm;
+    box-shadow: var(--shadow-lg);
+    font-family: var(--font-sans);
+    color: #333;
+    margin-bottom: var(--space-xl);
+    transition: all 0.3s ease;
+}
+
+/* Modern (Default) - already defined below as base styles */
+
+/* Classic */
+.classic {
+    font-family: 'Times New Roman', serif;
+}
+
+.classic .header {
+    border-bottom: 2px double #333;
+    text-align: left;
+}
+
+.classic .name {
+    font-family: 'Times New Roman', serif;
+    text-transform: none;
+    color: #000;
+}
+
+.classic .sectionTitle {
+    color: #000;
+    border-bottom: 1px solid #000;
+    text-transform: uppercase;
+}
+
+/* Minimal */
+.minimal {
+    font-family: var(--font-sans);
+}
+
+.minimal .header {
+    border-bottom: none;
+    text-align: left;
+    padding-bottom: 0;
+}
+
+.minimal .name {
+    font-weight: 300;
+    font-size: 3rem;
+    color: #000;
+    letter-spacing: -1px;
+}
+
+.minimal .sectionTitle {
+    color: #555;
+    border-bottom: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: var(--space-sm);
+}
+
+.minimal .itemHeader {
+    margin-bottom: 0;
+}
+
+
+.header {
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: var(--space-md);
+    margin-bottom: var(--space-lg);
+    text-align: center;
+}
+
+.name {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    color: var(--color-text);
+    margin-bottom: var(--space-sm);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-md);
+}
+
+.summary {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--color-text);
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: var(--space-lg);
+}
+
+.sectionTitle {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--space-xs);
+    margin-bottom: var(--space-md);
+    letter-spacing: 1px;
+}
+
+.item {
+    margin-bottom: var(--space-md);
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: var(--space-xs);
+}
+
+.itemTitle {
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.itemDate {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.itemSubtitle {
+    font-weight: 500;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-xs);
+}
+
+.itemDescription {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.itemTech {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-xs);
+}
+
+.skillsList {
+    line-height: 1.6;
+}
